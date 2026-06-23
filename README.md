@@ -14,7 +14,7 @@ Repositorio de recursos, scripts y notas para la producción de contenido en vid
 - Diseño gráfico: Canva / Adobe Illustrator
 - Grabación de pantalla: OBS Studio
 
-## Flujo de trabjo
+## Flujo de trabajo
 
 1. Planificación del guión
 2. Grabación
